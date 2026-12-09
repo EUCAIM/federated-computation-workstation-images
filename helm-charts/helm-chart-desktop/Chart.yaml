@@ -1,0 +1,27 @@
+apiVersion: v2
+
+name: desktop
+# Short description (can be extended in the README.md)
+description: Workstation with a graphical desktop environment
+type: application
+
+# This is the chart version. This version number should be incremented each time you make changes
+# to the chart and its templates, including the app version.
+# Versions are expected to follow Semantic Versioning (https://semver.org/)
+version: "2.5.0"
+
+# This is the version number of the application being deployed.
+# It is used for indicate the tag of the image to pull.
+appVersion: "3.18"
+
+home: https://github.com/EUCAIM/federated-computation-workstation-images/tree/main/helm-charts/helm-chart-desktop
+icon: https://raw.githubusercontent.com/EUCAIM/federated-computation-workstation-images/master/helm-charts/helm-chart-desktop/resources/logo.png
+
+sources:
+  - https://github.com/EUCAIM/federated-computation-workstation-images
+  - https://pytorch.org/docs
+  - https://guacamole.apache.org/doc/gug/using-guacamole.html
+
+maintainers: 
+  - name: I3M-UPV
+    contact: https://help.cancerimage.eu/

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+
+if [ "$HELM_APP_NAME" == "" ]; then
+    echo 'Error: $HELM_APP_NAME undefined'
+    read
+    exit
+fi
+
+
+echo 'This desktop will be deleted, please be sure all your work has been saved in the persistent-home.'
+echo 'Continue? (y/n)' && read RES
+if [ "$RES" == "y" ]; then     
+    echo 'Removing...'
+    echo 'Now you can close this tab of your browser or press [CTRL]+[SHIFT]+[ALT] to show the Guacamole menu and disconnect.'
+    helm uninstall $HELM_APP_NAME
+    read
+fi
+

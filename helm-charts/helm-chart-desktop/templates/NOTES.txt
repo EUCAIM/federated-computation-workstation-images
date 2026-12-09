@@ -1,0 +1,19 @@
+
+When the application is ready it will be accessible via Guacamole in the following URL: 
+  {{ include "platform.guacamole-url" . }}
+ 
+There should be a connection created for this desktop with the following name: 
+ + **{{ include "desktop.connectionName" . }}**
+It can take few seconds to appear (refresh the page if you do not see it).
+
+**IMPORTANT:** This desktop may be removed automatically if you don't connect to it for more than 7 days.
+               You should write all you want to save (algorithms, results of your jobs) in persistent-home (see below).
+
+Once in the remote desktop, remember...
+
+    To show/hide the Guacamole menu: CTRL+SHIFT+ALT
+
+    There will be one important directory:
+      - {{ include "desktop.executions.mountpath" . }}
+        [All the executions you have access to.]
+

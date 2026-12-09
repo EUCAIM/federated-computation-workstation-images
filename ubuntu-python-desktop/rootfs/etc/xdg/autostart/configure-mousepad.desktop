@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Configure mousepad
+Exec=lxterminal --command="sh /home/ds/.init/configure-mousepad.sh"
+Hiden=true

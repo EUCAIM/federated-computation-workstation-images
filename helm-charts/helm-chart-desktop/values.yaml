@@ -1,0 +1,25 @@
+# Default values for desktop.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+requests:
+  cpu: "1"
+  memory: "4Gi"
+
+harbor:
+  url: harbor.eucaim.cancerimage.eu
+  project: fedcomp
+
+# The mode the desktop should be launched as.
+# Accepted values: "user" or "reviewer"
+desktop_mode: user
+
+# Set a unique prefix identifier for your desktop 
+prefix: ""
+
+# What NFS volume should be mounted for the executions
+executions:
+  nfs: 
+    server: ""
+    path: ""
+
